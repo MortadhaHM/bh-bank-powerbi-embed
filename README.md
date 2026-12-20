@@ -20,7 +20,7 @@
 
 ## 📌 Présentation & Contexte
 
-Ce projet s'inscrit dans le cadre du stage de fin d'études / projet académique réalisé au sein de la **BH Bank** en partenariat avec **ESPRIT**.
+Ce projet a été réalisé pendant mon **stage d'été** (juillet – août 2026) au sein de la **BH Bank**, dans le cadre de ma formation d'ingénieur à **ESPRIT**.
 
 ### 🎯 Objectif Général
 Mettre en place une **solution décisionnelle bout-en-bout (Business Intelligence & Intégration Web)** permettant de surveiller et de monitorer la sécurité des transactions bancaires et la conformité **KYC** (*Know Your Customer*) dans un environnement bancaire simulé, sans dépendre d'une infrastructure ETL lourde ni de base de données relationnelle complexe.
